@@ -68,7 +68,7 @@ body {
 .hamburger {
   display: none;
   font-size: 22px;
-  color: white;
+  color: red;
   cursor: pointer;
 }
 
@@ -89,10 +89,6 @@ body {
     gap: 15px;
     padding: 20px 0;
     display: none;
-  }
-
-  .nav-menu.active {
-    display: flex;
   }
 
   .hamburger {

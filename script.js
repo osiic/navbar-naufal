@@ -3,5 +3,6 @@ const navMenu = document.getElementById("nav-menu");
 
 hamburger.addEventListener("click", () => {
   navMenu.classList.toggle("active");
+  console.log("Toggle Menu")
 });
 
